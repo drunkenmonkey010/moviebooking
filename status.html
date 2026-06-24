@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Booking Status</title>
+  <style>
+    body {
+      font-family: Arial;
+      padding: 20px;
+      background-color: #f5f5f5;
+    }
+
+    h2 {
+      color: #333;
+    }
+
+    .booking {
+      background: white;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    button {
+      background-color: red;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background-color: darkred;
+    }
+
+    a {
+      margin-right: 10px;
+      text-decoration: none;
+      color: blue;
+    }
+  </style>
+</head>
+<body>
+
+<h2>📄 Booking Status</h2>
+
+<!-- This section is filled dynamically by server -->
+<div id="bookings">
+
+  <!-- Example structure (for reference only) -->
+  <!--
+  <div class="booking">
+    <p>User: Abhinav</p>
+    <p>Movie: Inception</p>
+    <p>Show: Morning</p>
+    <p>Tier: Gold</p>
+    <p>Seats: 2</p>
+    <p>Total: ₹400</p>
+
+    <form action="/cancel" method="POST">
+      <input type="hidden" name="booking_id" value="1">
+      <button type="submit">❌ Cancel Ticket</button>
+    </form>
+  </div>
+  -->
+
+</div>
+
+<br>
+
+<a href="/booking">⬅ Back to Booking</a>
+<a href="/logout">Logout</a>
+
+</body>
+</html>

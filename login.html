@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      width: 320px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: red;
+      color: white;
+      border: none;
+    }
+
+    h2 {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <h2>Login</h2>
+
+  <form action="/login" method="POST" autocomplete="off">
+    <input name="username" placeholder="Username" autocomplete="off" required>
+    <input type="password" name="password" placeholder="Password" autocomplete="new-password" required>
+    <button>Login</button>
+  </form>
+
+  <h2>Signup</h2>
+
+  <form action="/signup" method="POST" autocomplete="off">
+    <input name="username" placeholder="New Username" autocomplete="off" required>
+    <input type="password" name="password" placeholder="New Password" autocomplete="new-password" required>
+    <button>Signup</button>
+  </form>
+
+</div>
+
+</body>
+</html>
